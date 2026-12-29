@@ -1,5 +1,5 @@
-# Lily Bouquet
+# Букет
 
-A static animated bouquet rendered from the supplied 3D scene.
+Самодостаточная страница с интерактивной анимацией букета. Вращение можно управлять мышью или касанием; доступны пауза и ускорение.
 
-The site runs directly from `index.html`; its rotation and bloom cycle use 200 rendered viewpoints in `assets/turn`.
+Сайт опубликован на GitHub Pages: https://superpyper500-coder.github.io/lily-bouquet/
