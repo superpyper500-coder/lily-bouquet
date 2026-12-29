@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>diamondart.dev — Lily Bouquet</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✿</text></svg>">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="poster">
+    <div class="bouquet-turn">
+      <img class="bloom-layer is-active" id="bouquet-a" src="./assets/turn/000.jpg" alt="Букет лилий в розовой упаковке" />
+      <img class="bloom-layer" id="bouquet-b" src="./assets/turn/000.jpg" alt="" aria-hidden="true" />
+    </div>
+    <div class="side-note" aria-label="Асечка какуля">Асечка какуля</div>
+
+    <header class="hud hud--top">
+      <a class="brand" href="#" aria-label="diamondart.dev">diamondart.dev</a>
+      <button class="menu" type="button" aria-label="Меню">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <div class="hud hud--bottom">
+      <div>
+        <p>rotation <span id="rotation">81.93°</span></p>
+        <p>bloom <span id="bloom-percent">6%</span></p>
+      </div>
+      <p class="letters"><span id="letters">9,573</span> letters</p>
+    </div>
+
+    <div class="controls" aria-label="Управление букетом">
+      <button id="pause" type="button" aria-label="Приостановить анимацию">
+        <span class="pause-icon"></span>
+      </button>
+      <button id="rotate" type="button" aria-label="Повернуть букет">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.34 5.66M20 11V5m0 6h-6"/></svg>
+      </button>
+    </div>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
